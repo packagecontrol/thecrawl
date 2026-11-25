@@ -26256,6 +26256,25 @@
       "first_seen": "2026-02-20T15:00:02Z"
     },
     {
+      "name": "ForceGroup",
+      "details": "https://github.com/Scribilicious/ForceGroup",
+      "author": "Jens Eldering",
+      "labels": [
+        "layout",
+        "groups",
+        "panes"
+      ],
+      "releases": [
+        {
+          "sublime_text": ">=3000",
+          "tags": true
+        }
+      ],
+      "source": "https://raw.githubusercontent.com/sublimehq/package_control_channel/refs/heads/master/repository.json",
+      "schema_version": "3.0.0",
+      "first_seen": "2026-11-25T20:03:33Z"
+    },
+    {
       "name": "ForceMoveToGroup",
       "details": "https://github.com/tkotosz/SublimeForceMoveToGroup",
       "releases": [
