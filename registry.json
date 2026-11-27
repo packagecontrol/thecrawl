@@ -14821,6 +14821,26 @@
       "first_seen": "2019-07-20T17:12:45Z"
     },
     {
+      "name": "Copy Path",
+      "details": "https://github.com/madmaxohyeah/sublime-copy-path",
+      "labels": [
+        "utilities",
+        "clipboard",
+        "json",
+        "yaml",
+        "xml"
+      ],
+      "releases": [
+        {
+          "sublime_text": ">=4215",
+          "tags": true
+        }
+      ],
+      "source": "https://raw.githubusercontent.com/sublimehq/package_control_channel/refs/heads/master/repository.json",
+      "schema_version": "3.0.0",
+      "first_seen": "2026-11-27T13:36:11Z"
+    },
+    {
       "name": "Copy PHP Namespace",
       "details": "https://github.com/frankdejonge/CopyNamespace",
       "releases": [
