@@ -63956,6 +63956,19 @@
       "first_seen": "2017-05-17T13:39:36Z"
     },
     {
+      "name": "RTL Preview",
+      "details": "https://github.com/itszux/RTLPreview",
+      "releases": [
+        {
+          "sublime_text": "*",
+          "tags": true
+        }
+      ],
+      "source": "https://raw.githubusercontent.com/sublimehq/package_control_channel/refs/heads/master/repository.json",
+      "schema_version": "3.0.0",
+      "first_seen": "2026-11-29T18:42:47Z"
+    },
+    {
       "name": "RTL To Dialog",
       "details": "https://github.com/mohammad6006/RTLtoDialog",
       "releases": [
