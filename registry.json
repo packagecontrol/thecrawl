@@ -3289,6 +3289,23 @@
       "first_seen": "2013-05-19T03:58:00Z"
     },
     {
+      "name": "ArkTS",
+      "details": "https://github.com/tinysniper/sublime-arkts",
+      "labels": [
+        "language syntax",
+        "snippets"
+      ],
+      "releases": [
+        {
+          "sublime_text": ">=4107",
+          "tags": true
+        }
+      ],
+      "source": "https://raw.githubusercontent.com/sublimehq/package_control_channel/refs/heads/master/repository.json",
+      "schema_version": "3.0.0",
+      "first_seen": "2026-11-30T22:55:28Z"
+    },
+    {
       "name": "ARM Assembly",
       "details": "https://github.com/tvi/Sublime-ARM-Assembly",
       "labels": [
@@ -83953,7 +83970,11 @@
       ],
       "releases": [
         {
-          "sublime_text": ">3092",
+          "sublime_text": "3092 - 4212",
+          "tags": "st3-"
+        },
+        {
+          "sublime_text": ">=4213",
           "tags": true
         }
       ],
