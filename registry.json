@@ -12491,7 +12491,7 @@
       "donate": "https://github.com/sponsors/yaroslavyaroslav",
       "releases": [
         {
-          "sublime_text": ">=4050",
+          "sublime_text": ">=4205",
           "tags": true
         }
       ],
@@ -13160,6 +13160,22 @@
       "source": "https://raw.githubusercontent.com/sublimehq/package_control_channel/refs/heads/master/repository.json",
       "schema_version": "3.0.0",
       "first_seen": "2014-02-17T19:55:09Z"
+    },
+    {
+      "name": "Color Scheme - Steadfast",
+      "details": "https://github.com/ello-lithuania/sublime-steadfast-color-schemes",
+      "labels": [
+        "color scheme"
+      ],
+      "releases": [
+        {
+          "sublime_text": ">=3149",
+          "tags": true
+        }
+      ],
+      "source": "https://raw.githubusercontent.com/sublimehq/package_control_channel/refs/heads/master/repository.json",
+      "schema_version": "3.0.0",
+      "first_seen": "2026-12-02T09:27:52Z"
     },
     {
       "name": "Color Scheme - Thunderstorm",
