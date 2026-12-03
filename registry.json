@@ -14567,6 +14567,28 @@
       "first_seen": "2019-02-19T00:12:47Z"
     },
     {
+      "name": "Converter Studio",
+      "details": "https://github.com/tariksucu/sublime-converter-studio",
+      "homepage": "https://converter.studio",
+      "labels": [
+        "convert",
+        "utilities",
+        "pdf",
+        "markdown",
+        "image",
+        "video"
+      ],
+      "releases": [
+        {
+          "sublime_text": ">=4107",
+          "tags": true
+        }
+      ],
+      "source": "https://raw.githubusercontent.com/sublimehq/package_control_channel/refs/heads/master/repository.json",
+      "schema_version": "3.0.0",
+      "first_seen": "2026-12-03T11:58:39Z"
+    },
+    {
       "name": "ConvertFullHalfWidth",
       "details": "https://github.com/naoyukik/SublimeConvertFullHalfWidth",
       "labels": [
@@ -82536,6 +82558,12 @@
           "date": "2026-11-11 09:00:00",
           "sublime_text": ">=4213",
           "url": "https://packages.monokai.pro/Theme - Monokai Pro/2.3.0/Theme - Monokai Pro.sublime-package"
+        },
+        {
+          "version": "2.3.1",
+          "date": "2026-12-03 09:00:00",
+          "sublime_text": ">=4213",
+          "url": "https://packages.monokai.pro/Theme - Monokai Pro/2.3.1/Theme - Monokai Pro.sublime-package"
         }
       ],
       "source": "https://packages.monokai.pro/packages.json",
@@ -90958,7 +90986,11 @@
       ],
       "releases": [
         {
-          "sublime_text": ">=3092",
+          "sublime_text": "<4200",
+          "tags": "st3-"
+        },
+        {
+          "sublime_text": ">=4200",
           "tags": true
         }
       ],
