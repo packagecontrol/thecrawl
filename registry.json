@@ -8777,6 +8777,24 @@
       "first_seen": "2013-05-31T01:56:38Z"
     },
     {
+      "name": "CalorieMath",
+      "details": "https://github.com/shipandsail/CalorieMath",
+      "labels": [
+        "nutrition",
+        "calculator",
+        "health"
+      ],
+      "releases": [
+        {
+          "sublime_text": ">=4000",
+          "tags": true
+        }
+      ],
+      "source": "https://raw.githubusercontent.com/sublimehq/package_control_channel/refs/heads/master/repository.json",
+      "schema_version": "3.0.0",
+      "first_seen": "2026-12-04T07:45:58Z"
+    },
+    {
       "name": "Camaleon",
       "labels": [],
       "first_seen": "2011-12-15T15:13:27Z",
@@ -67424,6 +67442,24 @@
       "first_seen": "2014-06-30T15:55:07Z"
     },
     {
+      "name": "ShotLedger",
+      "details": "https://github.com/shipandsail/ShotLedger",
+      "labels": [
+        "health",
+        "log",
+        "medication"
+      ],
+      "releases": [
+        {
+          "sublime_text": ">=4000",
+          "tags": true
+        }
+      ],
+      "source": "https://raw.githubusercontent.com/sublimehq/package_control_channel/refs/heads/master/repository.json",
+      "schema_version": "3.0.0",
+      "first_seen": "2026-12-04T07:45:58Z"
+    },
+    {
       "name": "shoulda-matchers Snippets",
       "details": "https://github.com/maxehmookau/shoulda-matchers-snippets",
       "releases": [
@@ -86524,6 +86560,23 @@
       "source": "https://raw.githubusercontent.com/sublimehq/package_control_channel/refs/heads/master/repository.json",
       "schema_version": "3.0.0",
       "first_seen": "2015-09-10T13:12:33Z"
+    },
+    {
+      "name": "Unicode NFD Highlighter",
+      "details": "https://github.com/wangyanxi/UnicodeNfdHighlighter",
+      "labels": [
+        "unicode",
+        "nfd"
+      ],
+      "releases": [
+        {
+          "sublime_text": ">=4205",
+          "tags": true
+        }
+      ],
+      "source": "https://raw.githubusercontent.com/sublimehq/package_control_channel/refs/heads/master/repository.json",
+      "schema_version": "3.0.0",
+      "first_seen": "2026-12-04T07:45:58Z"
     },
     {
       "name": "UnicodeCompletion",
