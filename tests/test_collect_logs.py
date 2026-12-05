@@ -269,12 +269,12 @@ def test_collect_logs_dedupes_run_id_with_found_updates(tmp_path, monkeypatch):
 def test_collect_logs_prunes_entries_outside_retention(tmp_path, monkeypatch):
     logs_path = tmp_path / "logs.json"
     old_entry = {
-        "date": "2024-08-01T00:00:00+00:00",
+        "date": "2023-10-06T11:59:59+00:00",
         "run_id": "1",
         "notes": "old",
     }
     fresh_entry = {
-        "date": "2024-10-01T12:00:00+00:00",
+        "date": "2023-10-06T12:00:00+00:00",
         "run_id": "2",
         "notes": "fresh",
     }

@@ -12,7 +12,7 @@ from typing import Any, NotRequired, TypedDict
 from ._utils import write_json
 
 DEFAULT_OUTPUT = "logs.json"
-HISTORY_DAYS = 32
+HISTORY_DAYS = 365
 
 
 class LogEntry(TypedDict):
@@ -82,7 +82,7 @@ def parse_args() -> Args:
         "--history-days",
         type=int,
         default=HISTORY_DAYS,
-        help="How many full days to keep (default: 32).",
+        help=f"How many full days to keep (default: {HISTORY_DAYS}).",
     )
     parser.add_argument(
         "--pretty",

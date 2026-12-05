@@ -258,7 +258,8 @@ The command above reuses the same layout as [CI](https://github.com/packagecontr
 #### `collect_logs.py`
 
 `scripts/collect_logs.py` appends the current run's `notes.txt` to `logs.json` (rolling history),
-keyed by run id and trimmed to a retention window (`--history-days`, default 32).
+keyed by run id and trimmed to a retention window (`--history-days`, default 365).
+This retains status data without extending the 30-day lifetime of Actions backup artifacts.
 
 If you pass a `--workspace` it include a `found_updates` list for packages detected in that run.
 
