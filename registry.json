@@ -5193,21 +5193,14 @@
     },
     {
       "name": "Baan",
-      "details": "https://github.com/masal/SublimeBaan",
       "labels": [
         "formatting",
         "language syntax",
         "snippets"
       ],
-      "releases": [
-        {
-          "sublime_text": "*",
-          "tags": true
-        }
-      ],
       "source": "https://raw.githubusercontent.com/sublimehq/package_control_channel/refs/heads/master/repository.json",
-      "schema_version": "3.0.0",
-      "first_seen": "2014-01-22T15:40:35Z"
+      "first_seen": "2014-01-22T15:40:35Z",
+      "removed": "2026-12-06T11:57:49Z"
     },
     {
       "name": "Babel",
@@ -21755,18 +21748,20 @@
         "mail",
         "mime",
         "e-mail",
-        "rfc2045",
-        "rfc2046",
-        "rfc2047",
-        "rfc4288",
-        "rfc4289",
-        "rfc2049"
+        "msg",
+        "mbx",
+        "mboxz"
       ],
-      "details": "https://github.com/mariozaizar/eml-tmLanguage",
+      "details": "https://github.com/mariozaizar/email.sublime-syntax",
       "author": "Mario Zaizar",
       "releases": [
         {
-          "sublime_text": "*",
+          "base": "https://github.com/mariozaizar/eml-tmLanguage",
+          "sublime_text": "<4143",
+          "tags": true
+        },
+        {
+          "sublime_text": ">=4143",
           "tags": true
         }
       ],
@@ -54466,19 +54461,12 @@
     },
     {
       "name": "Papyrus Assembly",
-      "details": "https://github.com/Cipscis/Papyrus_Assembly",
       "labels": [
         "language syntax"
       ],
-      "releases": [
-        {
-          "sublime_text": "*",
-          "branch": "master"
-        }
-      ],
       "source": "https://raw.githubusercontent.com/sublimehq/package_control_channel/refs/heads/master/repository.json",
-      "schema_version": "3.0.0",
-      "first_seen": "2012-10-03T14:08:42Z"
+      "first_seen": "2012-10-03T14:08:42Z",
+      "removed": "2026-12-06T11:57:49Z"
     },
     {
       "name": "Paradox",
@@ -70027,19 +70015,12 @@
     },
     {
       "name": "SPARC Assembly",
-      "details": "https://github.com/ProtractorNinja/SPARC-sublime",
       "labels": [
         "language syntax"
       ],
-      "releases": [
-        {
-          "sublime_text": "*",
-          "branch": "master"
-        }
-      ],
       "source": "https://raw.githubusercontent.com/sublimehq/package_control_channel/refs/heads/master/repository.json",
-      "schema_version": "3.0.0",
-      "first_seen": "2013-05-20T02:23:35Z"
+      "first_seen": "2013-05-20T02:23:35Z",
+      "removed": "2026-12-06T11:57:49Z"
     },
     {
       "name": "Spark",
@@ -77906,20 +77887,13 @@
     },
     {
       "name": "SumoSwissKnife",
-      "details": "https://github.com/scrummastermind/SumoSwissKnife",
       "labels": [
         "language syntax",
         "sumo"
       ],
-      "releases": [
-        {
-          "sublime_text": ">=3092",
-          "tags": true
-        }
-      ],
       "source": "https://raw.githubusercontent.com/sublimehq/package_control_channel/refs/heads/master/repository.json",
-      "schema_version": "3.0.0",
-      "first_seen": "2020-01-08T14:02:50Z"
+      "first_seen": "2020-01-08T14:02:50Z",
+      "removed": "2026-12-06T11:57:49Z"
     },
     {
       "name": "SunCycle",
