@@ -33235,6 +33235,22 @@
       "first_seen": "2015-11-19T13:09:07Z"
     },
     {
+      "name": "Humalis",
+      "details": "https://github.com/emch04/humalis-sublime",
+      "labels": [
+        "language syntax"
+      ],
+      "releases": [
+        {
+          "sublime_text": ">=4000",
+          "tags": true
+        }
+      ],
+      "source": "https://raw.githubusercontent.com/sublimehq/package_control_channel/refs/heads/master/repository.json",
+      "schema_version": "3.0.0",
+      "first_seen": "2026-12-06T20:19:39Z"
+    },
+    {
       "name": "Hungry Backspace",
       "details": "https://github.com/xdrop/Hungry-Backspace",
       "labels": [
