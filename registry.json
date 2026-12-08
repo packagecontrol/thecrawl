@@ -42878,52 +42878,14 @@
       "first_seen": "2021-10-04T08:57:56Z"
     },
     {
-      "releases": [
-        {
-          "url": "https://github.com/sublimelsp/LSP-file-watcher-rust/releases/download/1.1.9/LSP-file-watcher-rust_linux-arm64.zip",
-          "platforms": "linux-arm64",
-          "date": "2026-12-05 20:50:39",
-          "version": "1.1.9",
-          "sublime_text": ">=4148"
-        },
-        {
-          "url": "https://github.com/sublimelsp/LSP-file-watcher-rust/releases/download/1.1.9/LSP-file-watcher-rust_linux-x64.zip",
-          "platforms": "linux-x64",
-          "date": "2026-12-05 20:50:39",
-          "version": "1.1.9",
-          "sublime_text": ">=4148"
-        },
-        {
-          "url": "https://github.com/sublimelsp/LSP-file-watcher-rust/releases/download/1.1.9/LSP-file-watcher-rust_osx-arm64.zip",
-          "platforms": "osx-arm64",
-          "date": "2026-12-05 20:50:39",
-          "version": "1.1.9",
-          "sublime_text": ">=4148"
-        },
-        {
-          "url": "https://github.com/sublimelsp/LSP-file-watcher-rust/releases/download/1.1.9/LSP-file-watcher-rust_osx-x64.zip",
-          "platforms": "osx-x64",
-          "date": "2026-12-05 20:50:39",
-          "version": "1.1.9",
-          "sublime_text": ">=4148"
-        },
-        {
-          "url": "https://github.com/sublimelsp/LSP-file-watcher-rust/releases/download/1.1.9/LSP-file-watcher-rust_windows-arm64.zip",
-          "platforms": "windows-arm64",
-          "date": "2026-12-05 20:50:39",
-          "version": "1.1.9",
-          "sublime_text": ">=4148"
-        },
-        {
-          "url": "https://github.com/sublimelsp/LSP-file-watcher-rust/releases/download/1.1.9/LSP-file-watcher-rust_windows-x64.zip",
-          "platforms": "windows-x64",
-          "date": "2026-12-05 20:50:39",
-          "version": "1.1.9",
-          "sublime_text": ">=4148"
-        }
-      ],
       "name": "LSP-file-watcher-rust",
       "details": "https://github.com/sublimelsp/LSP-file-watcher-rust",
+      "releases": [
+        {
+          "sublime_text": ">=4148",
+          "tags": true
+        }
+      ],
       "source": "https://raw.githubusercontent.com/sublimelsp/repository/main/repository.json",
       "schema_version": "3.0.0",
       "first_seen": "2026-05-06T12:05:39Z"
@@ -43721,23 +43683,15 @@
       "first_seen": "2021-05-21T20:09:26Z"
     },
     {
-      "details": "https://github.com/statac-ssg/LSP-statac",
-      "issues": "https://git.statac.dev/statac/LSP-statac/issues",
+      "name": "LSP-statac",
       "labels": [
         "lsp",
         "markdown",
         "yaml"
       ],
-      "releases": [
-        {
-          "sublime_text": ">=4070",
-          "tags": true
-        }
-      ],
       "source": "https://raw.githubusercontent.com/sublimelsp/repository/main/repository.json",
-      "schema_version": "3.0.0",
-      "name": "LSP-statac",
-      "first_seen": "2026-10-27T16:42:11Z"
+      "first_seen": "2026-10-27T16:42:11Z",
+      "removed": "2026-12-08T00:41:44Z"
     },
     {
       "details": "https://github.com/sublimelsp/LSP-stylelint",
