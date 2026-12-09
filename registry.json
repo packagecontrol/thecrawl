@@ -74438,6 +74438,24 @@
       "first_seen": "2021-12-12T11:20:57Z"
     },
     {
+      "name": "SublimeLinter-contrib-lunte",
+      "details": "https://github.com/holepunchto/SublimeLinter-contrib-lunte",
+      "labels": [
+        "linting",
+        "SublimeLinter",
+        "javascript"
+      ],
+      "releases": [
+        {
+          "sublime_text": ">=4000",
+          "tags": true
+        }
+      ],
+      "source": "https://raw.githubusercontent.com/SublimeLinter/package_control_channel/master/packages.json",
+      "schema_version": "3.0.0",
+      "first_seen": "2026-12-09T22:30:04Z"
+    },
+    {
       "name": "SublimeLinter-contrib-makefile",
       "details": "https://github.com/giampaolo/SublimeLinter-contrib-makefile",
       "labels": [
