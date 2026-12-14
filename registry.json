@@ -48934,10 +48934,19 @@
     },
     {
       "name": "Move By Paragraph",
-      "details": "https://github.com/xsleonard/sublime-MoveByParagraph",
+      "details": "https://github.com/davidhcefx/sublime-MoveByParagraph",
+      "labels": [
+        "code navigation",
+        "text navigation"
+      ],
       "releases": [
         {
-          "sublime_text": "*",
+          "base": "https://github.com/xsleonard/sublime-MoveByParagraph",
+          "sublime_text": "<4000",
+          "tags": true
+        },
+        {
+          "sublime_text": ">=4000",
           "tags": true
         }
       ],
@@ -72171,21 +72180,30 @@
     {
       "name": "Sublime Tutor",
       "details": "https://github.com/jaipandya/SublimeTutor",
+      "labels": [
+        "tutorial",
+        "keymap",
+        "key binding"
+      ],
       "releases": [
         {
-          "sublime_text": ">=3000",
+          "sublime_text": "3000 - 3999",
           "platforms": "osx",
           "tags": "osx-"
         },
         {
-          "sublime_text": ">=3065",
+          "sublime_text": "3065 - 3999",
           "platforms": "windows",
           "tags": "win-"
         },
         {
-          "sublime_text": ">=3000",
+          "sublime_text": "3000 - 3999",
           "platforms": "linux",
           "tags": "linux-"
+        },
+        {
+          "sublime_text": ">=4000",
+          "tags": true
         }
       ],
       "source": "https://raw.githubusercontent.com/sublimehq/package_control_channel/refs/heads/master/repository.json",
