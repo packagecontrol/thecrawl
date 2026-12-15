@@ -6,6 +6,7 @@
     "https://donkirkby.github.io/live-py-plugin/sublime-package/package.json",
     "https://emmetio.github.io/sublime-text-plugin/registry.json",
     "https://packages.monokai.pro/packages.json",
+    "https://promptility.github.io/GAI-pages-pub/packages.json",
     "https://raw.githubusercontent.com/20Tauri/DoxyDoxygen/master/DoxyDoxygen.json",
     "https://raw.githubusercontent.com/afterdesign/jshintify/master/packages.json",
     "https://raw.githubusercontent.com/ajryan/CSharpreter/master/packages.json",
@@ -27103,6 +27104,28 @@
       "schema_version": "3.0.0",
       "name": "Gaelyk",
       "first_seen": "2012-05-19T19:53:00Z"
+    },
+    {
+      "name": "GAI",
+      "description": "Work together with AI. Generate, edit, and discuss text without leaving your editor. GAI connects Sublime Text to OpenAI-compatible Chat Completions endpoints.",
+      "author": "Promptility",
+      "homepage": "https://promptility.github.io/GAI-pages-pub/",
+      "issues": "https://github.com/promptility/GAI-issues/issues",
+      "readme": "https://raw.githubusercontent.com/promptility/GAI-pages-pub/main/package/README.md",
+      "releases": [
+        {
+          "version": "1.3.0",
+          "date": "2026-12-13 22:00:00",
+          "sublime_text": ">=4213",
+          "platforms": [
+            "*"
+          ],
+          "url": "https://sos-ch-dk-2.exo.io/promptility-assets/GAI/releases/v1.3.0/gai.sublime-package?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=EXO79309f0ee12d77aee4685818%2F20261213%2Fch-dk-2%2Fs3%2Faws4_request&X-Amz-Date=20261213T225652Z&X-Amz-Expires=31536000&X-Amz-SignedHeaders=host&x-id=GetObject&X-Amz-Signature=1c90d70eb81bec62de6bab91242807ffb13b6656d54f80f14a38bacfb1af49ed"
+        }
+      ],
+      "source": "https://promptility.github.io/GAI-pages-pub/packages.json",
+      "schema_version": "3.0.0",
+      "first_seen": "2026-12-15T03:20:15Z"
     },
     {
       "name": "Galen",
