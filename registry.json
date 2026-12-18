@@ -43634,6 +43634,24 @@
       "first_seen": "2021-06-08T20:23:28Z"
     },
     {
+      "details": "https://github.com/sublimelsp/LSP-relay",
+      "name": "LSP-relay",
+      "labels": [
+        "lsp",
+        "relay",
+        "graphql"
+      ],
+      "releases": [
+        {
+          "sublime_text": ">=4070",
+          "tags": true
+        }
+      ],
+      "source": "https://raw.githubusercontent.com/sublimelsp/repository/main/repository.json",
+      "schema_version": "3.0.0",
+      "first_seen": "2026-12-18T15:14:23Z"
+    },
+    {
       "name": "LSP-rome",
       "labels": [
         "lsp",
