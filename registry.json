@@ -43598,23 +43598,15 @@
       "first_seen": "2020-08-22T14:04:02Z"
     },
     {
-      "details": "https://github.com/PythonVoiceCodingPlugin/LSP-pyvoice",
       "name": "LSP-pyvoice",
-      "author": "mpourmpoulis",
       "labels": [
         "lsp",
         "voice coding",
         "accessibility"
       ],
-      "releases": [
-        {
-          "sublime_text": ">=4070",
-          "tags": true
-        }
-      ],
       "source": "https://raw.githubusercontent.com/sublimelsp/repository/main/repository.json",
-      "schema_version": "3.0.0",
-      "first_seen": "2024-07-22T10:15:20Z"
+      "first_seen": "2024-07-22T10:15:20Z",
+      "removed": "2026-12-19T21:56:21Z"
     },
     {
       "details": "https://github.com/sublimelsp/LSP-R",
