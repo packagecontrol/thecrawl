@@ -62344,6 +62344,22 @@
       "first_seen": "2018-02-20T16:37:59Z"
     },
     {
+      "name": "RememberScroll",
+      "details": "https://github.com/xnny/RememberScroll",
+      "labels": [
+        "utilities"
+      ],
+      "releases": [
+        {
+          "sublime_text": ">=4107",
+          "tags": true
+        }
+      ],
+      "source": "https://raw.githubusercontent.com/sublimehq/package_control_channel/refs/heads/master/repository.json",
+      "schema_version": "3.0.0",
+      "first_seen": "2026-12-21T09:45:43Z"
+    },
+    {
       "name": "RememberSyntax",
       "details": "https://github.com/Suor/RememberSyntax",
       "labels": [
@@ -63719,6 +63735,26 @@
       "source": "https://raw.githubusercontent.com/sublimehq/package_control_channel/refs/heads/master/repository.json",
       "schema_version": "3.0.0",
       "first_seen": "2012-01-30T07:35:06Z"
+    },
+    {
+      "name": "Rosewood Theme",
+      "details": "https://github.com/Rosewood-Theme/rosewood-theme-sublime",
+      "author": "Kate Salesin",
+      "labels": [
+        "color scheme",
+        "theme",
+        "dark",
+        "light"
+      ],
+      "releases": [
+        {
+          "sublime_text": ">=3153",
+          "tags": true
+        }
+      ],
+      "source": "https://raw.githubusercontent.com/sublimehq/package_control_channel/refs/heads/master/repository.json",
+      "schema_version": "3.0.0",
+      "first_seen": "2026-12-21T09:45:43Z"
     },
     {
       "name": "Roy",
