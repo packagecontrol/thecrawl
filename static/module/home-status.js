@@ -1,5 +1,7 @@
 import { extractCurrentlyFailingBlocks } from './status-failing.js'
 
+const DAY = 24 * 60 * 60 * 1000
+const MAX_GAP = DAY / 2
 const ERROR_CONCLUSIONS = new Set([
   'failure',
   'failed',
@@ -29,7 +31,7 @@ export function homeStatusView(entries, now = Date.now()) {
   const counts = { okay: 0, warning: 0, error: 0 }
   const segments = periods.map((period) => {
     const status = homeStatusForEntry(period.entry)
-    const stops = homeStatusDurationStops(period.duration, period.baseline)
+    const stops = homeStatusDurationStops(period.duration, period.baseline, period.previousGap)
     const classNames = ['home-status-segment', `is-${status}`]
     const styles = [`flex-grow: ${period.duration}`]
     counts[status] += 1
@@ -63,8 +65,8 @@ export function homeStatusView(entries, now = Date.now()) {
  * Map a crawler entry to one of the landing-page ribbon states.
  *
  * Workflow errors take precedence over warnings. Successful runs are warnings
- * when a currently-failing package has something other than the expected 403
- * and 404 responses.
+ * when a currently-failing package has something other than the expected
+ * 403 (private), 404 (missing) and 410 (gone) responses.
  *
  * @param {{ conclusion?: string, notes?: string }} entry
  * @returns {'okay' | 'warning' | 'error'}
@@ -84,7 +86,7 @@ export function homeStatusForEntry(entry) {
  * @template {{ date?: string }} T
  * @param {T[]} entries
  * @param {number} now
- * @returns {{ entry: T, timestamp: number, duration: number, baseline: number }[]}
+ * @returns {{ entry: T, timestamp: number, duration: number, baseline: number, previousGap: number }[]}
  */
 export function homeStatusPeriods(entries, now = Date.now()) {
   const datedEntries = (Array.isArray(entries) ? entries : [])
@@ -104,22 +106,27 @@ export function homeStatusPeriods(entries, now = Date.now()) {
     const baseline = median(gaps)
     const end = datedEntries[index + 1]?.timestamp ?? now
     const duration = Math.max(1, end - item.timestamp)
-    return { ...item, duration, baseline }
+    return { ...item, duration, baseline, previousGap: gaps.at(-1) ?? 0 }
   })
 }
 
 /**
- * Locate warning (1.5× median) and error (2× median) thresholds within a period.
- * With no preceding intervals, there is no timing warning.
+ * Warn at 1.5× the median and turn red at 2×, but never let a sustained
+ * slowdown teach the ribbon that a gap longer than 12 hours is normal.
+ * After such a gap, stay in warning until a timely run confirms recovery.
+ * Turn red sooner if the previous run ages out of the trailing 24 hours.
  *
  * @param {number} duration
  * @param {number} baseline
+ * @param {number} previousGap
  * @returns {{ warning: number, error: number | null } | null}
  */
-export function homeStatusDurationStops(duration, baseline) {
+export function homeStatusDurationStops(duration, baseline, previousGap = 0) {
   if (!Number.isFinite(duration) || !Number.isFinite(baseline) || baseline <= 0) return null
-  const warning = 1.5 * baseline
-  const error = 2 * baseline
+  const cadence = Math.min(baseline, MAX_GAP / 2)
+  const warning = previousGap > MAX_GAP ? 0 : 1.5 * cadence
+  const untilPreviousRunExpires = Math.max(0, DAY - previousGap)
+  const error = Math.min(2 * cadence, untilPreviousRunExpires)
   if (duration <= warning) return null
   return {
     warning: (warning / duration) * 100,
@@ -164,7 +171,7 @@ function hasUnexpectedPackageFailure(notes) {
   const blocks = extractCurrentlyFailingBlocks(notes || '')
   return blocks.some((block) => {
     const firstDetail = block.signature.split('\n')[1] || ''
-    return !/\b(?:403|404)\b/.test(firstDetail)
+    return !/\b(?:403|404|410)\b/.test(firstDetail)
   })
 }
 

@@ -20,6 +20,13 @@ describe('homepage status helpers', () => {
     expect(homeStatusForEntry({ conclusion: 'success', notes })).toBe('okay')
   })
 
+  it('does not turn a persistent 410 Gone into a crawler warning', () => {
+    const notes = '#### Currently failing\n- **Retired package** [since yesterday]\n  410 Gone'
+    expect(homeStatusForEntry({ conclusion: 'success', notes })).toBe('okay')
+    const mixed = `${notes}\n- **Busy**\n  429 Too Many Requests`
+    expect(homeStatusForEntry({ conclusion: 'success', notes: mixed })).toBe('warning')
+  })
+
   it('uses orange for 5xx and unknown package failures', () => {
     const serverError = [
       '#### Currently failing',
@@ -151,6 +158,42 @@ describe('homepage status helpers', () => {
     expect(homeStatusPeriods(entries.slice(0, 31), timestamp)[29]).toEqual(periods[29])
   })
 
+  it('shows sustained slowdowns even as the median rises, then clears on recovery', () => {
+    const hour = 60 * 60 * 1000
+    let timestamp = Date.UTC(2026, 11, 1)
+    const entries = []
+    // Eight-hour cadence, then weeks at one run every 16 hours, then recovery.
+    for (const gap of [...Array(30).fill(8), ...Array(32).fill(16), 6, 6]) {
+      entries.push({ date: new Date(timestamp).toISOString(), conclusion: 'success' })
+      timestamp += gap * hour
+    }
+    const { segments } = homeStatusView(entries.reverse(), timestamp)
+
+    expect(segments[29].className).toBe('home-status-segment is-okay')
+    expect(segments[30].style).toContain('--duration-warning-stop: 56.25%; --duration-error-stop: 75%')
+    // Eight hours into each subsequent gap only one run remains in the last day.
+    expect(segments.at(-3).style).toContain('--duration-warning-stop: 0%; --duration-error-stop: 50%')
+    expect(segments.at(-2).style).toBe(`flex-grow: ${6 * hour}; --duration-warning-stop: 0%`)
+    expect(segments.at(-1).className).toBe('home-status-segment is-okay')
+  })
+
+  it('accepts two evenly spaced runs per day without carrying over a warning', () => {
+    const hour = 60 * 60 * 1000
+    expect(homeStatusDurationStops(12 * hour, 12 * hour, 12 * hour)).toEqual({
+      warning: 75,
+      error: null,
+    })
+    expect(homeStatusDurationStops(6 * hour, 12 * hour, 12 * hour)).toBeNull()
+  })
+
+  it('stays red after a day without a run until another distinct run arrives', () => {
+    const entries = [0, 8, 34, 34].map(hour => ({
+      date: new Date(Date.UTC(2026, 11, 1, hour)).toISOString(),
+    }))
+    const view = homeStatusView(entries, Date.UTC(2026, 11, 1, 35))
+    expect(view.segments.at(-1).style).toContain('--duration-warning-stop: 0%; --duration-error-stop: 0%')
+  })
+
   it('ages the newest segment without changing its baseline', () => {
     const entries = [0, 4, 8].map(hour => ({
       date: new Date(Date.UTC(2026, 7, 14, hour)).toISOString(),
@@ -184,6 +227,7 @@ describe('homepage status helpers', () => {
         timestamp: Date.parse('2026-08-14T00:00:00Z'),
         duration: 1,
         baseline: 0,
+        previousGap: 0,
       },
     ])
   })
