@@ -49949,6 +49949,23 @@
       "first_seen": "2013-01-30T15:37:38Z"
     },
     {
+      "name": "Naysayer",
+      "details": "https://github.com/bradleysmith/naysayer-sublime",
+      "labels": [
+        "theme",
+        "color scheme"
+      ],
+      "releases": [
+        {
+          "sublime_text": ">=4000",
+          "tags": true
+        }
+      ],
+      "source": "https://raw.githubusercontent.com/sublimehq/package_control_channel/refs/heads/master/repository.json",
+      "schema_version": "3.0.0",
+      "first_seen": "2026-12-23T16:00:24Z"
+    },
+    {
       "details": "https://github.com/ssddanbrown/Nbspr",
       "releases": [
         {
