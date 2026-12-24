@@ -55097,6 +55097,26 @@
       "first_seen": "2014-07-11T17:00:48Z"
     },
     {
+      "name": "Paymos",
+      "details": "https://github.com/Paymos-labs/sublime-paymos",
+      "homepage": "https://paymos.io",
+      "labels": [
+        "payments",
+        "webhooks",
+        "snippets",
+        "api"
+      ],
+      "releases": [
+        {
+          "sublime_text": ">=4000",
+          "tags": true
+        }
+      ],
+      "source": "https://raw.githubusercontent.com/sublimehq/package_control_channel/refs/heads/master/repository.json",
+      "schema_version": "3.0.0",
+      "first_seen": "2026-12-24T15:31:31Z"
+    },
+    {
       "name": "PDB Finder",
       "details": "https://github.com/aleGpereira/sublime-pdb-finder",
       "releases": [
