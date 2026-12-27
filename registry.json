@@ -3733,6 +3733,24 @@
       "first_seen": "2018-12-19T16:24:12Z"
     },
     {
+      "name": "AssetFeed",
+      "details": "https://github.com/assetfeed/sublime-assetfeed",
+      "labels": [
+        "ai",
+        "text",
+        "writing"
+      ],
+      "releases": [
+        {
+          "sublime_text": ">=4000",
+          "tags": true
+        }
+      ],
+      "source": "https://raw.githubusercontent.com/sublimehq/package_control_channel/refs/heads/master/repository.json",
+      "schema_version": "3.0.0",
+      "first_seen": "2026-12-27T20:06:08Z"
+    },
+    {
       "name": "AssistantAI",
       "details": "https://github.com/kanutron/AssistantAI",
       "labels": [
@@ -28498,7 +28516,7 @@
       ],
       "releases": [
         {
-          "sublime_text": "*",
+          "sublime_text": ">=3000",
           "tags": true
         }
       ],
@@ -56860,6 +56878,23 @@
       "source": "https://raw.githubusercontent.com/sublimehq/package_control_channel/refs/heads/master/repository.json",
       "schema_version": "3.0.0",
       "first_seen": "2022-12-18T16:22:50Z"
+    },
+    {
+      "name": "Plumlang",
+      "details": "https://github.com/plumlang/sublime-plum",
+      "labels": [
+        "language syntax",
+        "build system"
+      ],
+      "releases": [
+        {
+          "sublime_text": ">=4075",
+          "tags": true
+        }
+      ],
+      "source": "https://raw.githubusercontent.com/sublimehq/package_control_channel/refs/heads/master/repository.json",
+      "schema_version": "3.0.0",
+      "first_seen": "2026-12-27T20:06:08Z"
     },
     {
       "name": "Pluto",
