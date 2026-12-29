@@ -249,7 +249,7 @@ def failing_sort_key(pkg) -> tuple[int, int, str]:
     if status_match := re.match(r"^(\d{3})\s", reason):
         return (0, int(status_match.group(1)), name)
 
-    if reason.startswith("fatal: 404"):
+    if reason.startswith(("fatal: 404", "fatal: 410")):
         return (2, 0, name)
 
     return (1, 0, name)

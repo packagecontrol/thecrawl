@@ -1,3 +1,6 @@
+from unittest.mock import AsyncMock
+
+from aiohttp import ClientResponseError
 import pytest
 
 import scripts.crawl as crawl_mod
@@ -59,6 +62,31 @@ async def test_crawl_keeps_fail_reason_on_heartattack_skip(set_now, capsys):
         "https://github.com/example/repo-takeover: OLD != NEW"
         in capsys.readouterr().err
     )
+
+
+@pytest.mark.asyncio
+async def test_410_is_fatal_but_retried_for_30_days(set_now, monkeypatch, capsys):
+    entry = {
+        "name": "GoneRepo",
+        "details": "https://bitbucket.org/example/gone",
+        "source": "https://example.com/repository.json",
+    }
+    fetch = AsyncMock(side_effect=ClientResponseError(None, (), status=410, message="Gone"))
+    monkeypatch.setattr(crawl_mod, "fetch_bitbucket_info", fetch)
+
+    set_now("2024-06-01T00:00:00Z")
+    result = await crawl(object(), entry, {})
+    assert result["fail_reason"] == "fatal: 410 Gone"
+
+    set_now("2024-06-30T00:00:00Z")
+    result = await crawl(object(), entry, result)
+    assert fetch.await_count == 2
+
+    set_now("2024-07-01T00:00:00Z")
+    result = await crawl(object(), entry, result)
+    assert fetch.await_count == 2
+    assert result["fail_reason"] == "fatal: 410 Gone"
+    assert "Skip soft-tombstoned *GoneRepo*: fatal: 410 Gone" in capsys.readouterr().err
 
 
 @pytest.mark.asyncio

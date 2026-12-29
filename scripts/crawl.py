@@ -391,18 +391,18 @@ async def crawl(
 
         # A fail_reason starting with "fatal: " soft-tombstones the package,
         # immediately excluding it from the published channel.
-        # - 404s because all release assets we might have collected will also 404.
+        # - 404 and 410 because cached release URLs are also unavailable.
         # - HeartAttacks because of a vulnerability
         if isinstance(e, aiohttp.ClientResponseError):
             err(
                 f"HTTP error during crawl for {package['name']}: "
                 f"{e.status} {e.message.removesuffix('.')}", end=". "
             )
-            fatal = "fatal: " if e.status == 404 else ""
+            fatal = "fatal: " if e.status in {404, 410} else ""
             out["fail_reason"] = f"{fatal}{e.status} {e.message}"
         elif isinstance(e, SkipCrawling):
             reason = str(e)
-            if reason.startswith("fatal: 404"):
+            if reason.startswith(("fatal: 404", "fatal: 410")):
                 err(f"Skip soft-tombstoned *{package['name']}*: {reason}")
             else:
                 reason = reason.removeprefix("fatal: ")
@@ -823,8 +823,8 @@ def maybe_skip_crawling(
     )
     if resurrecting:
         return
-    if fail_reason.startswith("fatal: 404"):
-        # For 404's we have "auto-resurrection" aka retries for 30 days
+    if fail_reason.startswith(("fatal: 404", "fatal: 410")):
+        # Retry unreachable repositories for 30 days to allow automatic recovery.
         if failing_since := existing.get("failing_since"):
             try:
                 failing_since_dt = datetime.strptime(failing_since, UTC_FORMAT)

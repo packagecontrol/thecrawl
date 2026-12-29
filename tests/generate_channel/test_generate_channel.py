@@ -255,6 +255,7 @@ def test_generate_channel_sorts_failing_report_in_groups(tmp_path, capsys):
             "status_502_b": failing_pkg("Beta Status", "502 Bad Gateway"),
             "other_b": failing_pkg("Beta Other", "denied: blocked by rule"),
             "other_a": failing_pkg("Alpha Other", "fatal: 500 Server Error"),
+            "fatal_410": failing_pkg("Gone", "fatal: 410 Gone"),
             "fatal_404_b": failing_pkg("Beta 404", "fatal: 404 Not Found"),
             "fatal_404_a": failing_pkg("Alpha 404", "fatal: 404 Not Found"),
         },
@@ -285,6 +286,7 @@ def test_generate_channel_sorts_failing_report_in_groups(tmp_path, capsys):
         "Beta Other",
         "Alpha 404",
         "Beta 404",
+        "Gone",
     ]
 
 
