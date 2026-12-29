@@ -17468,6 +17468,30 @@
       "first_seen": "2012-09-15T13:28:18Z"
     },
     {
+      "details": "https://github.com/Jawuilp/DataCrag",
+      "labels": [
+        "sql",
+        "sqlite",
+        "database",
+        "json",
+        "csv",
+        "tsv",
+        "formatter",
+        "pretty",
+        "data"
+      ],
+      "releases": [
+        {
+          "sublime_text": ">=4000",
+          "tags": true
+        }
+      ],
+      "source": "https://raw.githubusercontent.com/sublimehq/package_control_channel/refs/heads/master/repository.json",
+      "schema_version": "3.0.0",
+      "name": "DataCrag",
+      "first_seen": "2026-12-29T14:27:12Z"
+    },
+    {
       "name": "Dataiku",
       "details": "https://github.com/jereze/DataikuSublimeText",
       "releases": [
@@ -67793,6 +67817,28 @@
       "first_seen": "2011-12-15T15:25:10Z"
     },
     {
+      "name": "SidebarFavorites",
+      "details": "https://github.com/lode/sublime-sidebar-favorites",
+      "labels": [
+        "favorite",
+        "sidebar",
+        "file navigation"
+      ],
+      "releases": [
+        {
+          "sublime_text": ">=4081",
+          "platforms": [
+            "linux",
+            "osx"
+          ],
+          "tags": true
+        }
+      ],
+      "source": "https://raw.githubusercontent.com/sublimehq/package_control_channel/refs/heads/master/repository.json",
+      "schema_version": "3.0.0",
+      "first_seen": "2026-12-29T14:27:12Z"
+    },
+    {
       "name": "SideBarFolders",
       "labels": [],
       "first_seen": "2014-02-05T03:56:36Z",
@@ -78134,6 +78180,25 @@
       "source": "https://raw.githubusercontent.com/sublimehq/package_control_channel/refs/heads/master/repository.json",
       "schema_version": "3.0.0",
       "first_seen": "2016-03-11T15:33:05Z"
+    },
+    {
+      "name": "SupaBird",
+      "details": "https://github.com/Farid18baku/sublime-supabird",
+      "labels": [
+        "productivity",
+        "publishing",
+        "twitter",
+        "writing"
+      ],
+      "releases": [
+        {
+          "sublime_text": ">=4050",
+          "tags": true
+        }
+      ],
+      "source": "https://raw.githubusercontent.com/sublimehq/package_control_channel/refs/heads/master/repository.json",
+      "schema_version": "3.0.0",
+      "first_seen": "2026-12-29T14:27:12Z"
     },
     {
       "name": "Super Ant",
