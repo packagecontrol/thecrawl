@@ -8,7 +8,6 @@
     "https://packages.monokai.pro/packages.json",
     "https://promptility.github.io/GAI-pages-pub/packages.json",
     "https://raw.githubusercontent.com/20Tauri/DoxyDoxygen/master/DoxyDoxygen.json",
-    "https://raw.githubusercontent.com/afterdesign/jshintify/master/packages.json",
     "https://raw.githubusercontent.com/ajryan/CSharpreter/master/packages.json",
     "https://raw.githubusercontent.com/amazedkoumei/SublimeKnifeSolo/master/packages.json",
     "https://raw.githubusercontent.com/Andr3as/Sublime-SurroundWith/master/packages.json",
@@ -37560,22 +37559,12 @@
     },
     {
       "name": "jshintify",
-      "description": "Run jshint with your own jshintrc and show errors in status bar.",
-      "author": "Rafa\u0142 'afterdesign' Malinowski",
-      "homepage": "http://afterdesign.github.io/jshintify/",
-      "readme": "https://raw.github.com/afterdesign/jshintify/master/README.md",
       "labels": [
         "linting"
       ],
-      "releases": [
-        {
-          "sublime_text": "*",
-          "details": "https://github.com/afterdesign/jshintify/tags"
-        }
-      ],
       "source": "https://raw.githubusercontent.com/afterdesign/jshintify/master/packages.json",
-      "schema_version": "2.0",
-      "first_seen": "2013-07-22T13:23:39Z"
+      "first_seen": "2013-07-22T13:23:39Z",
+      "removed": "2026-12-30T17:47:11Z"
     },
     {
       "name": "jsimports",
@@ -51212,6 +51201,27 @@
       "first_seen": "2014-03-24T13:25:36Z"
     },
     {
+      "name": "Nodecode",
+      "details": "https://github.com/nodecode-ai/nodecode-sublime",
+      "homepage": "https://nodecode.ai/",
+      "labels": [
+        "ai",
+        "llm",
+        "security",
+        "coding",
+        "chat"
+      ],
+      "releases": [
+        {
+          "sublime_text": ">=4000",
+          "tags": true
+        }
+      ],
+      "source": "https://raw.githubusercontent.com/sublimehq/package_control_channel/refs/heads/master/repository.json",
+      "schema_version": "3.0.0",
+      "first_seen": "2026-12-30T17:47:11Z"
+    },
+    {
       "name": "NodeEval",
       "details": "https://github.com/mediaupstream/SublimeText-NodeEval",
       "releases": [
@@ -54246,7 +54256,7 @@
       ],
       "releases": [
         {
-          "sublime_text": "*",
+          "sublime_text": ">=3000",
           "tags": true
         }
       ],
@@ -80906,24 +80916,12 @@
     },
     {
       "name": "termX",
-      "homepage": "https://malinowski.be/termX",
-      "details": "https://github.com/afterdesign/termX",
       "labels": [
         "terminal"
       ],
-      "releases": [
-        {
-          "sublime_text": "*",
-          "platforms": [
-            "osx",
-            "osx-x64"
-          ],
-          "tags": true
-        }
-      ],
       "source": "https://raw.githubusercontent.com/sublimehq/package_control_channel/refs/heads/master/repository.json",
-      "schema_version": "3.0.0",
-      "first_seen": "2012-11-08T18:52:25Z"
+      "first_seen": "2012-11-08T18:52:25Z",
+      "removed": "2026-12-30T17:47:11Z"
     },
     {
       "details": "https://github.com/ternjs/tern_for_sublime",
