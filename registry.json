@@ -18702,6 +18702,7 @@
       "first_seen": "2016-01-05T03:54:49Z"
     },
     {
+      "fetching_source_failed": "2026-12-31T03:35:40Z",
       "name": "DirectorySettings",
       "previous_names": [
         "SuperSettings"
