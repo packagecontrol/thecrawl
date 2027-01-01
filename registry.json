@@ -26076,6 +26076,22 @@
       "first_seen": "2015-01-30T20:45:10Z"
     },
     {
+      "name": "Flynt Color Scheme",
+      "details": "https://github.com/flynt-theme/flynt-sublime",
+      "labels": [
+        "color scheme"
+      ],
+      "releases": [
+        {
+          "sublime_text": "*",
+          "tags": true
+        }
+      ],
+      "source": "https://raw.githubusercontent.com/sublimehq/package_control_channel/refs/heads/master/repository.json",
+      "schema_version": "3.0.0",
+      "first_seen": "2027-01-01T16:06:28Z"
+    },
+    {
       "name": "Fmt",
       "details": "https://github.com/mitranim/sublime-fmt",
       "releases": [
